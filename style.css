@@ -6,9 +6,9 @@
 --font-body: "Outfit", sans-serif;
 
   /* Colors: one background, one text color, one accent */
-  --bg: #8C7C5D;
-  --text: #40730E;
-  --accent: #214001
+ --bg: #f6f4ec;
+--text: #1f2a24;
+--accent: #2f6f4f;
 
   /* Type */
   --size-base: 1.125rem;
