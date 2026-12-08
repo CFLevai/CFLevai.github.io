@@ -6,20 +6,20 @@
 --font-body: "Outfit", sans-serif;
 
   /* Colors: one background, one text color, one accent */
-  --bg: #fbf8f3;
-  --text: #1c1c1c;
-  --accent: #c8421f;
+  --bg: #59452C;
+  --text: #40730E;
+  --accent: #214001
 
   /* Type */
   --size-base: 1.125rem;
   --line-height: 1.6;
 
   /* Grid */
-  --columns: 12;
-  --gap: 1.5rem;
-  --margin: 1.5rem;
-  --content-start: 3;   /* content begins in this column */
-  --content-span: 8;    /* and spans this many columns */
+  --columns: 16;
+  --gap: 2rem;
+  --margin: 1rem;
+  --content-start: 4;   /* content begins in this column */
+  --content-span: 10;    /* and spans this many columns */
 }
 
 * { box-sizing: border-box; }
